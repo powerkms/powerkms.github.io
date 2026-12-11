@@ -26,7 +26,7 @@ export const LOCATION_ADDRESS = "3층 살롱4&5"
 export const TRANSPORTATION_INFO = ""
 
 /** 장소에 대한 길찾기용 검색어. 비우면 장소 링크를 숨깁니다. */
-export const MAP_SEARCH_QUERY = "서울 서초구 신반포로 176"
+export const MAP_SEARCH_QUERY = "JW 메리어트 호텔 서울"
 
 /** 축하 마음을 전하실 계좌 정보입니다. */
 export const GIFT_ACCOUNT = {
