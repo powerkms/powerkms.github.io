@@ -6,7 +6,6 @@ import { Calendar } from "./component/calendar"
 import { Gallery } from "./component/gallery"
 import { Information } from "./component/information"
 import { LazyDiv } from "./component/lazyDiv"
-import { ShareButton } from "./component/shareButton"
 import { EVENT_PROGRAM, GIFT_ACCOUNT, RECEPTION_INFO } from "./const"
 import { GALLERY_IMAGES } from "./images"
 
@@ -78,8 +77,6 @@ function App() {
           </section>
         </LazyDiv>
 
-        {/* 카카오톡/링크 공유 버튼 */}
-        <ShareButton />
       </div>
     </div>
   )
