@@ -46,7 +46,7 @@ function App() {
         </LazyDiv>
 
         <LazyDiv className="card-group">
-          <section className="card rsvp">
+          <LazyDiv className="card rsvp">
             <h2>참석 여부</h2>
             <div className="rsvp-frame">
               <iframe
@@ -60,11 +60,11 @@ function App() {
                 로드 중…
               </iframe>
             </div>
-          </section>
+          </LazyDiv>
         </LazyDiv>
 
         <LazyDiv className="card-group">
-          <section className="card gift-account">
+          <LazyDiv className="card gift-account">
             <h2>축하 마음 전하실 곳</h2>
             <p className="gift-account-details">
               <span>{GIFT_ACCOUNT.bank}</span>
@@ -74,7 +74,7 @@ function App() {
             <p className="gift-flower-notice">
               화환, 화분, 꽃다발은 정중히 사양합니다.
             </p>
-          </section>
+          </LazyDiv>
         </LazyDiv>
 
       </div>
